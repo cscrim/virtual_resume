@@ -2,6 +2,12 @@ import { contactLinks } from "../data/contactLinks";
 import { skillsAndTools } from "../data/skillsAndTools";
 import { experienceDetails } from "../data/experienceDetails";
 import { educationDetails } from "../data/educationDetails";
+
+import { certificationDetails } from "../data/certificationDetails";
+
+// import { keyachDetails } from "../data/keyachDetails";
+
+
 // import CourtneyResume from "../assets/files/courtneyresume.pdf";
 // import { DownloadSimple } from "@phosphor-icons/react";
 // import LinkButton from "../components/LinkButton";
@@ -45,15 +51,41 @@ function Experience() {
                 />
               );
             })}
+            <br></br>
+            <br></br>
+            <h2>Profile</h2>
+          <p className="text-xl">
+            SaaS professional and program management leader with 8+ years of experience spanning customer success, post-sales operations, and revenue strategy. Proven ability to translate business objectives into scalable programs, optimize cross-functional processes, and deliver actionable insights. Skilled at navigating complex stakeholder environments and connecting strategy, systems, and execution.
+          </p>
           </div>
         </section>
 
+
+
+
         <section className="section-card md:col-span-1 row-span-1 md:order-3">
-          <h2>Profile</h2>
+
+          {/* <h2>Profile</h2>
           <p className="text-xl">
             With 8+ years of experience in SaaS, I blend technical expertise and business strategy to build user-centric, scalable solutions. Proficient in full-stack development and API integrations, I create products that drive both innovation and functionality. My ability to bridge technical and business needs enables me to lead teams and deliver impactful products that align with market demands.
-          </p>
+          </p> */}
+
+            <h2>Key Acheivements</h2>
+            <p className="text-xl">
+              <strong>Architect of Scale Award </strong><br /><br />
+              Recognized by SurveyMonkey leadership for driving scalable post-sales initiatives and advancing one-to-many relationships that equip CSMs with the tools, automation, and insights to drive business outcomes.  
+              <br />
+              <br />
+              <br />
+              <strong>Drove Revenue Through Data</strong><br /><br />
+              Developed an executive business case, quantifying the ROI of up-skilling and re-skilling existing employees versus filling open roles, directly contributing to a multi-million dollar account renewal at SkillSoft.
+            </p>
+          
         </section>
+
+
+
+
 
         <section className="section-card md:col-span-2 md:row-span-3 md:order-2">
           <h2>Experience</h2>
@@ -99,12 +131,33 @@ function Experience() {
         <section className="section-card md:col-span-1 row-span-1 md:order-5">
           <h2>Skills</h2>
           <ChipList labels={skillsAndTools.skills} variant="secondary" />
-        </section>
 
-        <section className="section-card md:col-span-1 row-span-1 md:order-6">
+            <br></br>
+            <br></br>
           <h2>Tools</h2>
           <ChipList labels={skillsAndTools.tools} variant="secondary" />
         </section>
+
+        {/* <section className="section-card md:col-span-1 row-span-1 md:order-6">
+          <h2>Tools</h2>
+          <ChipList labels={skillsAndTools.tools} variant="secondary" />
+        </section> */}
+
+        <section className="section-card md:col-span-1 row-span-1 md:order-6">
+          <h2>Certifications</h2>
+
+          <IconList listItems={certificationDetails} />
+          
+        </section>
+
+
+
+       
+
+        
+
+        
+
       </div>
     </main>
   );

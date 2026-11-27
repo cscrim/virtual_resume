@@ -1,32 +1,119 @@
 export const experienceDetails = [
+
+
+  {
+    id: "signify",
+    jobTitle: "Senior Program Manager, GTM Operations",
+    company: "SurveyMonkey | San Mateo, CA (Remote)",
+    yearRange: "Jul 2025 - Present",
+    description: [
+      "CSQL Program: Led the evolution and operationalization of CSM-sourced leads, expanding Salesforce automation to support both upsell/cross-sell and renewal opportunities, streamlining sales hand-off and preserving CSM revenue attribution",
+      "SPIFF Program: Owned ~$1M annual incentive program overseeing strategy, eligbility, performance tracking, and quarterly payouts across multiple motions which generated $10M+ in pipeline and $4M in closed-won revenue",
+      "Financial Forecasting: Drove CSG's bottom-up financial forecast managing forecast models and variance analysis which includes commit movements, expected risk of churn recovery, and upside adjustments to assess projected attainment against financial targets",
+      "Pricing & Revenue Optimization: Orchestrated quarterly price increase initiatives across CS leadership, driving pricing strategy, analysis, Salesforce execution, and automated communications which delivered $700k in uplift revenue",
+      "President's Club Program: Developed and maintained program analytics which included a comprehensive scoring model and dashboard, governed exception requests, and delivered official ranking updates for ongoing visibility",
+      "Health Scores: Advanced the enterprise customer health scoring model across product usage, subscription health, integrations & add-ons, and customer sentiment. Led the development and roll-out of automated risk signals and interventions, driving cross-functional alignment and organizational enablement",
+      "Multi-Year Program: Led foundational system architecture changes to enable the auto-renewal of multi-year contracts, coordinating enhancements across legal and revenue operations. Established pipeline visibility and performance tracking to support the organization's 15% MY bookings target",
+      "Business Intelligence & Executive Reporting: Synthesized business performance data across GRR, NRR, renewals, and expansion into recurring executive read-outs, alongside ad-hoc anlysis supporting leadership priorities"
+    ],
+    skillsAndTools: [
+      "salesforce reporting & dashboards",
+      "advanced excel",
+      "KPI/OKR setting",
+      "tableau",
+      "financial analysis",
+      "SQL",
+      "business strategy",
+      "agile methodology",
+      "amplitude",
+      "gainsight",
+      "einstein analytics",
+      "enablement",
+      "automated communication"
+      
+    ],
+  },
+
+  {
+    id: "pushops",
+    jobTitle: "Enterprise Customer Success Manager",
+    company: "Push Operations | Vancouver, BC (Remote)",
+    yearRange: "Nov 2024 - Jul 2025",
+    description: [
+      "Enterprise Portfolio Management: Managed a portfolio of 80 enterprise accounts representing $2M ARR, driving product adoption, account growth, and retention through strategic engagement and ongoing value realization",
+      "Customer Retention & Churn Mitigation: Developed targeted retention strategies for the top 10% of at-risk accounts, addressing service gaps and rebuilding customer relationships to turn dissatisfied customers into internal champions",
+      "Revenue Growth & Expansion: Identified and secured upsell opportunities across AI features and BI dashboards, helping customers leverage automation and data-driven insights to improve efficiency and reduce costs",
+      "Process Optimization: Executed cross-functional initiatives to improve the customer lifecycle, refining onboarding-to-CSM handoff and mapping critical customer success workflows to strengthen operational efficiency",
+    ],
+    skillsAndTools: [
+      "Vitally",
+      "data analysis",
+      "zendesk",
+      "Salesforce",
+      "Jira",
+      "Guru",
+      "product adoption",
+      "growth & retention strategy",
+      "project management",
+      "implementation",
+      
+    ],
+  },
+
+{
+      id: "bespoke",
+      jobTitle: "Product & Process Manager",
+      company: "Signify (Philips Lighting) | Markham, ON (Internship)",
+      yearRange: "Feb 2025 - May 2024",
+      description: [
+        "Business Intelligence & Dashboard Development: Developed an integrated PowerBI dashboard combining SAP and Snowflake data to centralize agent performance metrics and provide visibility into operational KPI's",
+        "Data Integration & Analytics: Applied SQL and Power Query to clean, enrich, and transform complex datasets, establishing data relationships to support accurate and reliable analysis",
+        "Commercial Pricing Analysis: Leveraged data-mining and product-level analysis to uncover pricing trends, assess commercial performance, and develop forecasts supporting strategic business planning",
+        "Process Automation: Identified operational inefficiencies and partnered with cross-functional project teams to develop process improvement and automation strategies",
+      ],
+      skillsAndTools: [
+        "PowerBI",
+        "SQL",
+        "Power Query",
+        "R Studio",
+        "Snowflake",
+        "SAP",
+        "Data Visualization",
+        "Python",
+        "Automation & Scripting",
+        "ETL Best Practices",
+        "product pricing & planning",
+      ],
+    },
+
+
+
     {
       id: "skillsoft",
       jobTitle: "Senior Operations Manager, Customer Success",
-      company: "Skillsoft | Fredericton, NB",
+      company: "Skillsoft | Fredericton, NB (Remote)",
       yearRange: "May 2024 - Aug 2024",
       description: [
-        "Initiated and led the development of the Learning Edge platform, a centralized website that streamlined access to key resources and reporting tools for both clients and internal teams",
-        "Played a pivotal role in the implementation and QA of the Quarterly Business Review software, collaborating with cross-functional teams to ensure smooth deployment across the organization",
-        "Analyzed client LMS data to identify actionable insights, prioritizing opportunities for product improvement and roadmap refinement",
-        "Optimized onboarding with ChurnZero segmentation for targeted outreach and retention tracking",
+        "Platform Development & Enablement: Initiated and led the development of the Learning Edge platform, centralizing client and internal access to key resources, reporting, and operational tools",
+        "Customer Value Realization: Analyzed LMS usage, course completion, and certification data alongside client-specific job role insights to quantify the ROI of employee up-skilling and re-skilling. Served as subject matter expert supporting CSMs in renewal engagements with Fortune 100 accounts",
+        "Business Process & Technology Implementation: Played a key role in the implementation and quality assurance of quarterly business review software, partnering with cross-functional teams to support organization-wide deployment and enablement",
+        "Customer Lifecycle Optimization: Enhanced onboarding and retention processes through ChurnZero segmentation, enabling more targeted customer outreach and proactive retention tracking",
       ],
       skillsAndTools: [
         "advanced excel",
         "data analysis",
-        "performance dashboards",
+        "ChurnZero",
         "front-end development",
         "SQL",
-        "ChurnZero",
         "HTML",
         "CSS",
         "JSON",
-        "Agile Methodologies",
-        "Percipio lms",
-        "software qa",
+        "learning management",
         "salesforce",
+        "QA & User Acceptance Testing"
       ],
     },
-    {
+    /* {
       id: "bespoke",
       jobTitle: "Assistant Vice President, Client Success",
       company: "Bespoke Metrics | Toronto, ON",
@@ -52,11 +139,12 @@ export const experienceDetails = [
         "Financial Metrics",
         "AWS",
       ],
-    },
+    },*/
+    /*
     {
       id: "bluetrain",
       jobTitle: "Digital Project Manager",
-      company: "Bluetrain Inc.",
+      company: "Bluetrain Inc. | Sherwood Park, AB",
       yearRange: "Jan 2022 - Nov 2022",
       description: [
         "Coordinated the development of wireframes and mockups for website redevelopment projects, and managed the execution of multi-channel digital marketing campaigns to drive growth",
@@ -100,5 +188,6 @@ export const experienceDetails = [
         "SOQL",
         "Agile Methodologies",
       ],
-    },
+    }, 
+    */
   ];
