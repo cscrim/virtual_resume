@@ -64,7 +64,7 @@ export const experienceDetails = [
       id: "bespoke",
       jobTitle: "Product & Process Manager",
       company: "Signify (Philips Lighting) | Markham, ON (Internship)",
-      yearRange: "Feb 2025 - May 2024",
+      yearRange: "Feb 2025 - May 2025",
       description: [
         "Business Intelligence & Dashboard Development: Developed an integrated PowerBI dashboard combining SAP and Snowflake data to centralize agent performance metrics and provide visibility into operational KPI's",
         "Data Integration & Analytics: Applied SQL and Power Query to clean, enrich, and transform complex datasets, establishing data relationships to support accurate and reliable analysis",
